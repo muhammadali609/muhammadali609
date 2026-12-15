@@ -1,97 +1,124 @@
-# Hi, I'm Muhammad Ali 👋
+# Muhammad Ali
 
-### Backend-Focused Full-Stack Developer | Computer Science Student
+**Backend-Focused Full-Stack Developer | Computer Science Undergraduate**
 
-I'm a Computer Science student at FAST-NUCES, Karachi, with an interest in backend engineering, software development, and building practical applications.
+Karachi, Pakistan
 
-I enjoy working on backend systems, designing REST APIs, working with databases, and exploring how software systems work internally.
+I am a Computer Science undergraduate at **FAST-NUCES, Karachi**, focused on backend development, software engineering, and building practical software systems.
 
-- 🎓 BS Computer Science Student at FAST-NUCES
-- 💻 Interested in Backend Development and Software Engineering
-- 🌱 Currently strengthening my skills in Python, FastAPI, and backend development
-- 🔍 Exploring AI integration, scalable systems, and software architecture
-- 📍 Karachi, Pakistan
+My primary interests include backend architecture, API development, database design, distributed systems, and the engineering principles behind reliable and maintainable applications. I enjoy translating ideas into functional software, solving technical problems, and understanding how systems operate beyond their interfaces.
+
+I work primarily with **Python, FastAPI, Node.js, React, PostgreSQL, and MongoDB**, while continuously developing my understanding of software architecture, system design, and scalable application development.
+
+Currently pursuing my BS Computer Science degree, with expected graduation in January 2028.
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technical Skills
 
-**Languages**
+**Programming Languages**
 
-`C` `C++` `Python` `JavaScript` `C#` `SQL`
+`Python` `JavaScript` `C` `C++` `C#` `SQL`
 
-**Backend Development**
+**Backend Engineering**
 
-`FastAPI` `Node.js` `REST APIs` `WebSockets` `AsyncIO`
+`FastAPI` `Node.js` `REST APIs` `WebSockets` `AsyncIO` `Socket Programming`
 
 **Frontend Development**
 
-`React` `HTML` `CSS` `JavaScript`
+`React` `HTML` `CSS` `TypeScript`
 
-**Databases**
+**Databases & Data Management**
 
 `PostgreSQL` `MongoDB` `MySQL` `SQLite` `Oracle SQL`
 
 **Libraries & Frameworks**
 
-`NumPy` `Pandas` `Matplotlib` `Scikit-learn` `Entity Framework Core`
+`SQLAlchemy` `Entity Framework Core` `NumPy` `Pandas` `Matplotlib` `Scikit-learn`
 
-**Tools & Platforms**
+**Development Tools & Platforms**
 
-`Git` `GitHub` `Linux` `VS Code`
+`Git` `GitHub` `Linux` `Docker` `VS Code`
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-### HookRelay
-A backend-focused webhook management platform.
+### MEM-OS — Persistent Memory for AI Coding Agents
+**Final Year Project | Research & Development**
 
-- Working with FastAPI and PostgreSQL
-- Exploring asynchronous processing and reliable webhook delivery
-- Focused on backend architecture and API development
+A project-oriented memory system designed to preserve development context across different AI coding assistants.
+
+- Addresses the problem of losing project history when switching between AI coding tools.
+- Focuses on persistent, project-dependent memory rather than agent-dependent context.
+- Aims to enable different coding agents to retrieve and continue existing project knowledge.
+
+**Repository:** [MEM-OS](https://github.com/hassnainaziz056/mem-os)
+
+### HookRelay — Webhook Management Platform
+**Backend Engineering Project | In Progress**
+
+A backend-focused platform for receiving, storing, managing, and processing webhook events.
+
+- Developing REST APIs using FastAPI.
+- Implementing PostgreSQL persistence with SQLAlchemy.
+- Working on asynchronous processing and reliable event handling.
+- Exploring backend architecture and webhook delivery mechanisms.
+
+**Repository:** [HookRelay](https://github.com/muhammadali609/HookRelay)
+
+### Daraayi — Personal Finance & Wealth Management Platform
+**Full-Stack Application | In Progress**
+
+A personal finance platform focused on financial tracking and management, designed around practical financial workflows.
+
+- Backend development using Python and FastAPI.
+- PostgreSQL database design and management.
+- Financial transactions, expense tracking, budgets, and savings goals.
+- Modular backend architecture, authentication, and REST API development.
+- React and TypeScript frontend.
 
 ### Parallel Matrix Multiplication
-A Parallel and Distributed Computing project using C++ and OpenMP.
+**Parallel & Distributed Computing**
 
-- Serial and parallel matrix multiplication
-- Cache-blocking optimization
-- Performance analysis using execution time, speedup, and efficiency
+An implementation and performance analysis of parallel matrix multiplication using C++ and OpenMP.
 
-### Wedrobe – Wedding Dress Rental Marketplace
-A software engineering project focused on a Pakistani wedding dress rental marketplace.
+- Implemented serial and parallel matrix multiplication.
+- Applied cache-blocking techniques for performance optimization.
+- Evaluated execution time, speedup, and parallel efficiency.
+- Experimented with different matrix sizes, block sizes, and thread configurations.
 
-### Smart Pathfinding & Traffic Prediction
-An algorithmic and machine learning project.
-
-- A* pathfinding algorithm
-- Search visualization
-- Traffic prediction using machine learning
-
-### University Exam Result Portal
-An operating systems project demonstrating process synchronization and inter-process communication.
-
-- System V IPC
-- Shared memory and semaphores
-- Reader-writer synchronization
-
-### Student Management System
-A software application focused on managing student-related information and operations.
+**Repository:** [Parallel Matrix Multiplication](https://github.com/muhammadali609/PDC-Parallel-Matrix-Multiplication)
 
 ---
 
-## 📊 GitHub Activity
+## Professional Interests
 
-![GitHub Profile Views](https://komarev.com/ghpvc/?username=muhammadali609&style=flat&color=0e75b6)
-
----
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Muhammad Ali](https://linkedin.com/in/muhammad-ali-3555a7299/)
-- **GitHub:** [muhammadali609](https://github.com/muhammadali609)
-- **Email:** [muhammadali.avg@gmail.com](mailto:muhammadali.avg@gmail.com)
+- Backend Engineering and API Development
+- Software Architecture and System Design
+- Distributed and Concurrent Systems
+- Database Design and Management
+- AI Integration and Intelligent Applications
+- Problem Solving and Software Engineering Practices
 
 ---
 
-*Always learning, building, and improving.*
+## Professional Opportunities
+
+I am actively looking for **software engineering internships, backend development opportunities, and entry-level roles**, including remote opportunities.
+
+I am particularly interested in working with engineering teams where I can contribute to real-world projects, strengthen my engineering skills, and gain experience building and maintaining production-oriented software systems.
+
+If you are recruiting, working on an interesting engineering project, or interested in collaborating, feel free to get in touch.
+
+---
+
+## Contact
+
+**Email:** [muhammadali.avg@gmail.com](mailto:muhammadali.avg@gmail.com)
+
+**LinkedIn:** [Muhammad Ali](https://linkedin.com/in/muhammad-ali-3555a7299/)
+
+**GitHub:** [muhammadali609](https://github.com/muhammadali609)
+
+**Location:** Karachi, Pakistan
